@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { articles, categories, getCategoryLabel, type CategorySlug } from "@/lib/content";
+import SiteHeader from "@/app/components/site-header";
 
 export function generateStaticParams() {
   return categories.map((category) => ({ slug: category.slug }));
@@ -19,21 +20,7 @@ export default function CategoryPage({ params }: { params: Promise<{ slug: strin
 
     return (
       <main className="page-shell">
-        <header className="topbar">
-          <div className="topbar-inner">
-            <Link href="/" className="brand-mark" aria-label="Lunex home">
-              LUNEX
-            </Link>
-            <nav className="main-nav" aria-label="Main navigation">
-              {categories.map((navCategory) => (
-                <Link key={navCategory.slug} href={`/category/${navCategory.slug}`} className={navCategory.slug === categorySlug ? "active" : undefined}>
-                  {navCategory.label}
-                </Link>
-              ))}
-              <Link href="/">About</Link>
-            </nav>
-          </div>
-        </header>
+        <SiteHeader />
 
         <section className="listing-header">
           <p className="listing-kicker">Category</p>

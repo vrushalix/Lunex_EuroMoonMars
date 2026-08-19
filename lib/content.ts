@@ -38,8 +38,7 @@ export const articles: Article[] = [
     publishedAt: "2026-08-03",
     author: "Vrushali Chittaranjan",
     authorTitle: "Field correspondent",
-    authorImage:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80",
+    authorImage: "/vrushali-chittaranjan.png",
     heroImage:
       "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1600&q=80",
     heroImageAlt: "Lunar landscape analogue with mission gear and research equipment",
@@ -76,27 +75,40 @@ export const articles: Article[] = [
     publishedAt: "2026-07-21",
     author: "Vrushali Chittaranjan",
     authorTitle: "Policy editor",
-    authorImage:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80",
-    heroImage:
-      "https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?auto=format&fit=crop&w=1600&q=80",
-    heroImageAlt: "Conference hall with delegates and global space researchers",
-    heroImageCredit: "Conference imagery from the 2026 COSPAR program",
+    authorImage: "/vrushali-chittaranjan.png",
+    heroImage: "/cospar-2026-florence.jpg",
+    heroImageAlt: "Delegates gathered beneath the COSPAR 2026 Florence assembly screen",
+    heroImageCredit: "COSPAR 2026 Scientific Assembly, Florence / Courtesy of Nitya Palekar",
     body: [
       {
         type: "paragraph",
         text:
-          "At this year's COSPAR sessions, the central concern was no longer if lunar activity will expand, but how it will be governed once the pace of missions accelerates. The agenda reflected a more mature conversation around shared standards, data exchange, and the operational assumptions that shape a sustainable near-term presence beyond Earth orbit.",
+          "Florence gave the 46th COSPAR Scientific Assembly a setting that was both historic and forward-looking. From August 1 to 9, 2026, researchers, students, and professionals from across the space community gathered in person to compare results, test assumptions, and ask what sustainable space research should look like as missions reach farther and operate longer.",
       },
       {
         type: "paragraph",
         text:
-          "A recurring theme was the need for mission interoperability. Telemetry, sample handling workflows, and even naming conventions were discussed not as technical trivia but as practical enablers for multi-party cooperation. Several participants argued that the more governments and private groups move into the same orbital and lunar territory, the more important transparent, standardized interfaces become.",
+          "For Nitya Palekar, a biotechnologist and International Space University alumna, the assembly was also a first-hand introduction to the breadth of modern space research. Her earlier work on Martian rovers and aerial vehicles opened the door to COSPAR, but the programme quickly widened the view: life sciences, astrobiology, planetary protection, human health, and the practical limits of exploration all appeared in the same conversation.",
       },
       {
         type: "paragraph",
         text:
-          "The discipline of planetary protection was also reintroduced as a strategic question rather than a compliance exercise. Delegates raised the stakes of contamination management, not only for scientific integrity but for the credibility of future launch and landing operations. The language was consequential, practical, and plainly focused on the years ahead rather than any single flagship moment.",
+          "Among the sessions that stayed with her were discussions of cancer and space radiobiology from Dr. Ozzy of DLR, head-down bed-rest studies presented by Serafino Paulo Mansueto of the University of Padova, and advanced biotechnological methods for planetary surface exploration from Dr. Magega Cooper of NASA. Together, they made one point clear: exploration is not a single discipline. It is a chain of connected questions about bodies, machines, environments, and responsibility.",
+      },
+      {
+        type: "pullquote",
+        text:
+          "The value of COSPAR is the chance to see different fields of space research in one place, and to understand how closely they depend on one another.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "The assembly's official programme also reflected that international character. COSPAR 2026 was designed as an exclusively in-person meeting, with invited voices spanning planetary science, space astronomy, space medicine, Earth observation, and the emerging space economy. The format encouraged the conversations that are harder to reproduce online: a question after a panel, a connection made between sessions, or a research problem reframed over coffee in Florence.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "For Palekar, those connections included researchers and professionals from NASA, South Korea, Hong Kong, Germany, Poland, and the wider space life-sciences community. She also looked ahead to presenting her team's work on August 8 on behalf of the International Space University. The experience ended with gratitude to Dr. Bernard Foing and the organising committee, and with a promise to return for the 47th assembly in China.",
       },
     ],
   },
@@ -109,8 +121,7 @@ export const articles: Article[] = [
     publishedAt: "2026-07-11",
     author: "Vrushali Chittaranjan",
     authorTitle: "Systems analyst",
-    authorImage:
-      "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80",
+    authorImage: "/vrushali-chittaranjan.png",
     heroImage:
       "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1600&q=80",
     heroImageAlt: "Lunar rover engineering model under testing",
@@ -147,8 +158,7 @@ export const articles: Article[] = [
     publishedAt: "2026-06-29",
     author: "Vrushali Chittaranjan",
     authorTitle: "Observation desk",
-    authorImage:
-      "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=200&q=80",
+    authorImage: "/vrushali-chittaranjan.png",
     heroImage:
       "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=1600&q=80",
     heroImageAlt: "Solar eclipse event with darkened sky and observation teams",
@@ -180,8 +190,7 @@ export const articles: Article[] = [
     publishedAt: "2026-06-12",
     author: "Vrushali Chittaranjan",
     authorTitle: "Commercial reporting",
-    authorImage:
-      "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80",
+    authorImage: "/vrushali-chittaranjan.png",
     heroImage:
       "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80",
     heroImageAlt: "Business and engineering discussion around future lunar infrastructure",

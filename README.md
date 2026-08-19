@@ -126,3 +126,32 @@ The site is designed to evolve naturally as more content is published and as the
 ## Next Recommended Step
 
 Publish the project to a public Git repository and deploy it with Vercel so it becomes live for everyone to view.
+
+---
+
+## Iteration Log: EuroMoonMars and COSPAR Feature
+
+### 10. Brand identity update
+- Added a shared site header used by the homepage, article pages, and category pages.
+- Added the Lunex and EuroMoonMars identity beside one another in the navigation lockup.
+- Kept the treatment compact and editorial so the brand does not compete with article headlines.
+
+### 11. Author image update
+- Added the supplied Vrushali Chittaranjan portrait to the local `public/` assets.
+- Updated every article data record to use the same author portrait.
+- Preserved the existing author name and article metadata structure for future editorial updates.
+
+### 12. COSPAR article update
+- Replaced the placeholder COSPAR story with a reported experience feature based on Nitya Palekar's COSPAR conference report.
+- Added context from the official COSPAR 2026 programme and assembly information.
+- Covered the Florence setting, the in-person international format, life sciences, astrobiology, planetary protection, space radiobiology, bed-rest research, biotechnology, networking, and the International Space University presentation.
+- Added a pull quote to create a clear editorial pause in the article body.
+
+### 13. COSPAR imagery update
+- Added the supplied COSPAR 2026 Florence group photograph as the feature cover image.
+- Stored the image locally as `public/cospar-2026-florence.jpg` so it is included in Vercel builds and does not depend on an external image host.
+- Stored the supplied author portrait locally as `public/vrushali-chittaranjan.png`.
+
+### Source note
+
+The COSPAR feature combines the supplied Nitya Palekar report with current public information from the official COSPAR 2026 website. The supplied photograph is credited in the article as courtesy of Nitya Palekar.
