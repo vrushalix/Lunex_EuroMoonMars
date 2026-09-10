@@ -1,10 +1,11 @@
 import Link from "next/link";
-import { articles, categories, getCategoryLabel } from "@/lib/content";
+import { articles, getCategoryLabel, getHighlightArticle } from "@/lib/content";
 import SiteHeader from "@/app/components/site-header";
+import SubscribeForm from "@/app/components/subscribe-form";
 
 export default function Home() {
-  const featured = articles[0];
-  const remaining = articles.slice(1);
+  const featured = getHighlightArticle();
+  const remaining = articles.filter((article) => article.slug !== featured.slug);
 
   return (
     <main className="page-shell">
@@ -15,6 +16,9 @@ export default function Home() {
           <img src={featured.heroImage} alt={featured.heroImageAlt} />
           <div className="featured-copy">
             <div className="eyebrow-row">
+              {featured.is_highlight ? (
+                <span className="eyebrow-links"><span>Highlight</span><span>•</span></span>
+              ) : null}
               {featured.categories.map((categorySlug, index) => (
                 <span key={categorySlug} className="eyebrow-links">
                   <span>{getCategoryLabel(categorySlug)}</span>
@@ -47,6 +51,8 @@ export default function Home() {
           </Link>
         ))}
       </section>
+
+      <SubscribeForm />
     </main>
   );
 }

@@ -20,7 +20,7 @@ export default function SiteHeader() {
               {category.label}
             </Link>
           ))}
-          <Link href="/">About</Link>
+          <Link href="/about">About</Link>
         </nav>
       </div>
     </header>

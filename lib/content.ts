@@ -1,9 +1,9 @@
 export type CategorySlug =
-  | "analog-astronaut-missions"
-  | "cospar"
-  | "lunar-rover-architecture"
-  | "solar-eclipse-details"
-  | "business-development";
+  | "events"
+  | "planetary-science"
+  | "engineering"
+  | "outreach"
+  | "business";
 
 export type Article = {
   slug: string;
@@ -17,15 +17,17 @@ export type Article = {
   heroImage: string;
   heroImageAlt: string;
   heroImageCredit: string;
+  is_highlight?: boolean;
+  gallery?: Array<{ src: string; alt: string; caption: string }>;
   body: Array<{ type: "paragraph" | "pullquote"; text: string }>;
 };
 
 export const categories: Array<{ slug: CategorySlug; label: string }> = [
-  { slug: "analog-astronaut-missions", label: "Analog Astronaut Missions" },
-  { slug: "cospar", label: "COSPAR" },
-  { slug: "lunar-rover-architecture", label: "Lunar Rover / Architecture" },
-  { slug: "solar-eclipse-details", label: "Solar Eclipse Details" },
-  { slug: "business-development", label: "Business Development" },
+  { slug: "events", label: "Events" },
+  { slug: "planetary-science", label: "Planetary Science" },
+  { slug: "engineering", label: "Engineering" },
+  { slug: "outreach", label: "Outreach" },
+  { slug: "business", label: "Business" },
 ];
 
 export const articles: Article[] = [
@@ -34,7 +36,7 @@ export const articles: Article[] = [
     title: "Lunar base operations are being rehearsed in the harshest analog sites on Earth",
     deck:
       "Teams are testing logistics, habitat routines, and crew coordination under conditions designed to mirror the Moon's limits.",
-    categories: ["analog-astronaut-missions", "lunar-rover-architecture"],
+    categories: ["events", "engineering"],
     publishedAt: "2026-08-03",
     author: "Vrushali Chittaranjan",
     authorTitle: "Field correspondent",
@@ -71,7 +73,7 @@ export const articles: Article[] = [
     title: "COSPAR delegates focus on lunar policy, planetary protection, and mission interoperability",
     deck:
       "A short briefing from the latest research agenda showing where international coordination is accelerating.",
-    categories: ["cospar", "business-development"],
+    categories: ["events", "planetary-science"],
     publishedAt: "2026-07-21",
     author: "Vrushali Chittaranjan",
     authorTitle: "Policy editor",
@@ -117,7 +119,7 @@ export const articles: Article[] = [
     title: "Rover architecture is trending toward modular, serviceable chassis for extended mission life",
     deck:
       "Design teams are optimizing for repairability, payload flexibility, and thermal resilience under lunar dust conditions.",
-    categories: ["lunar-rover-architecture"],
+    categories: ["engineering"],
     publishedAt: "2026-07-11",
     author: "Vrushali Chittaranjan",
     authorTitle: "Systems analyst",
@@ -154,7 +156,7 @@ export const articles: Article[] = [
     title: "Eclipse corridors are being mapped with greater precision for scientific and public observation",
     deck:
       "Observers are combining satellite forecasting, atmospheric modeling, and field logistics to reduce uncertainty in eclipse flights.",
-    categories: ["solar-eclipse-details"],
+    categories: ["events"],
     publishedAt: "2026-06-29",
     author: "Vrushali Chittaranjan",
     authorTitle: "Observation desk",
@@ -186,7 +188,7 @@ export const articles: Article[] = [
     title: "Commercial lunar services are moving from pilot concepts to procurement conversations",
     deck:
       "New agreements show a wider shift toward service-based lunar infrastructure and long-horizon partnerships.",
-    categories: ["business-development", "lunar-rover-architecture"],
+    categories: ["business", "engineering"],
     publishedAt: "2026-06-12",
     author: "Vrushali Chittaranjan",
     authorTitle: "Commercial reporting",
@@ -213,6 +215,100 @@ export const articles: Article[] = [
       },
     ],
   },
+  {
+    slug: "epsc-2026-a-journey-through-the-science-of-our-solar-system",
+    title: "EPSC 2026 brought the Solar System's biggest questions into one room",
+    deck:
+      "From spacecraft instruments and astrodynamics to icy moons, early-career researchers, and the coffee between sessions, a first-person report from Europe's planetary science gathering.",
+    categories: ["events", "planetary-science"],
+    publishedAt: "2026-09-10",
+    author: "Vrushali Chittaranjan",
+    authorTitle: "Conference correspondent",
+    authorImage: "/vrushali-chittaranjan.png",
+    heroImage: "/epsc-opening-poster.jpg",
+    heroImageAlt: "Opening poster display at EPSC 2026",
+    heroImageCredit: "EPSC 2026 conference photography / Vrushali Chittaranjan",
+    is_highlight: true,
+    gallery: [
+      {
+        src: "/epsc-3492.jpg",
+        alt: "EPSC 2026 exhibition display with spacecraft mission posters",
+        caption: "Mission displays turned the conference spaces into a map of active exploration.",
+      },
+      {
+        src: "/epsc-3494.jpg",
+        alt: "Spacecraft hardware display at EPSC 2026",
+        caption: "Hardware and instruments made the engineering behind planetary science visible.",
+      },
+      {
+        src: "/epsc-3496.jpg",
+        alt: "Close view of a planetary mission display at EPSC 2026",
+        caption: "A close look at the systems that carry instruments into deep space.",
+      },
+      {
+        src: "/epsc-3499.jpg",
+        alt: "Planetary mission exhibit at EPSC 2026",
+        caption: "The exhibition connected mission design with the worlds scientists hope to understand.",
+      },
+      {
+        src: "/epsc-3500.jpg",
+        alt: "Spacecraft model and conference exhibit at EPSC 2026",
+        caption: "Models and displays gave the conference a tangible sense of scale.",
+      },
+    ],
+    body: [
+      {
+        type: "paragraph",
+        text:
+          "What happens when scientists from across the world come together to ask some of humanity's biggest questions? How did our Solar System form? What lies beneath the surface of distant moons? Could Mars once have supported life? What can the atmospheres of Venus and Jupiter tell us about the worlds around us? For five days, the European Planetary Science Congress brought planetary scientists, engineers, researchers, students, industry professionals, and space enthusiasts together to explore them.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "EPSC offered a glimpse into the enormous amount of work behind every space mission. Designing scientific instruments, planning spacecraft trajectories, and analysing years of data are different jobs, but the conference made clear how closely they depend on one another.",
+      },
+      {
+        type: "pullquote",
+        text:
+          "Exploring another world begins long before a spacecraft reaches it.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "The opening sessions focused on the instruments that allow us to study worlds millions of kilometres away. Cameras, spectrometers, radar systems, and particle detectors act as a spacecraft's senses, turning composition, temperature, magnetic environments, and surface processes into data that can be studied on Earth. The message was practical: every discovery depends on years of engineering, testing, and scientific planning before launch.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Missions such as BepiColombo, ExoMars, and JUICE featured prominently. BepiColombo is navigating the intense environment around Mercury; ExoMars continues Europe's effort to investigate Mars and its potential to have supported life; and JUICE is travelling toward Jupiter to study Ganymede, Europa, and Callisto, worlds whose icy surfaces may conceal environments that can teach us about habitability.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Another strand of the conference reached into astrodynamics. Spacecraft cannot simply point at a destination and accelerate there. Gravity from planets, moons, and the Sun shapes the route, and carefully planned flybys can change a spacecraft's speed and direction while saving fuel. EPSC made that hidden mathematics part of the story: the calculations that ensure a spacecraft arrives at the right place and the right time.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Sessions on Juno, Cassini, and Europa Clipper showed how every encounter builds a more detailed picture of the outer Solar System. Comets and asteroids added another perspective. These objects are cosmic time capsules, preserving clues about the raw materials from which planets formed and the conditions that existed billions of years ago.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Perhaps the most striking part of EPSC was the range of disciplines represented. Physics, chemistry, geology, biology, engineering, computer science, mathematics, and atmospheric science all appeared in the same programme. The early-career events made that interdisciplinary culture especially visible, creating room for researchers to exchange ideas and discover how expertise from one field can solve a problem in another.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "The poster sessions brought the people behind the science into focus. Researchers and students translated months or years of work into diagrams, photographs, graphs, and conversations that lasted only a few minutes. Even when the science was highly technical, the enthusiasm of the presenters made one thing clear: planetary science is not only about distant worlds. It is about people being curious enough to ask questions about them.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "No conference report would be complete without its unofficial support system: coffee. Between discussions of spacecraft trajectories, planetary atmospheres, icy moons, and asteroid composition, coffee, pastries, and snacks kept conversations moving. After five days of presentations, workshops, posters, and conversations, EPSC left a simple impression: planetary exploration is not just about going somewhere new. It is about learning to see the familiar universe in a completely new way.",
+      },
+    ],
+  },
 ];
 
 export function getCategoryLabel(slug: CategorySlug) {
@@ -221,4 +317,8 @@ export function getCategoryLabel(slug: CategorySlug) {
 
 export function getArticleBySlug(slug: string) {
   return articles.find((article) => article.slug === slug);
+}
+
+export function getHighlightArticle() {
+  return articles.find((article) => article.is_highlight === true) ?? articles[0];
 }

@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { articles, categories, getArticleBySlug, getCategoryLabel } from "@/lib/content";
+import { articles, getArticleBySlug, getCategoryLabel } from "@/lib/content";
 import SiteHeader from "@/app/components/site-header";
+import SubscribeForm from "@/app/components/subscribe-form";
 
 export function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }));
@@ -26,6 +27,9 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
         <article className="article-shell">
           <div className="article-header">
             <div className="eyebrow-row">
+              {article.is_highlight ? (
+                <span className="eyebrow-links"><span>Highlight</span><span>•</span></span>
+              ) : null}
               {article.categories.map((categorySlug, index) => (
                 <span key={categorySlug} className="eyebrow-links">
                   <Link href={`/category/${categorySlug}`}>{getCategoryLabel(categorySlug)}</Link>
@@ -84,6 +88,19 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
               return <p key={index}>{block.text}</p>;
             })}
           </div>
+
+          {article.gallery?.length ? (
+            <section className="article-gallery" aria-label="EPSC 2026 photo gallery">
+              {article.gallery.map((image) => (
+                <figure key={image.src}>
+                  <img src={image.src} alt={image.alt} />
+                  <figcaption>{image.caption}</figcaption>
+                </figure>
+              ))}
+            </section>
+          ) : null}
+
+          <SubscribeForm />
         </article>
 
         <section className="related-stories">
